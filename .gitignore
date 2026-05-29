@@ -1,0 +1,17 @@
+# Compiled binaries
+debug.w32/
+release.w32/
+*.exe
+*.o
+*.a
+
+# wxFormBuilder temp files
+*.fbp.bak
+*.flg
+
+# ZinjaI temp files
+*.bak
+
+# OS files
+Thumbs.db
+.DS_Store
