@@ -1,6 +1,6 @@
 # Apartment Reservation Management System
 
-A desktop application built in C++ with a graphical user interface (GUI) for managing apartment/unit reservations. Developed as an academic project at UTN, Paraná, Argentina.
+A desktop application built in C++ with a graphical user interface (GUI) for managing apartment/unit reservations. Developed as an academic project at UNL, Santa Fe, Argentina.
 
 ## Overview
 
